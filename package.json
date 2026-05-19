@@ -1,0 +1,8 @@
+{
+  "name": "local-ai-editor",
+  "private": true,
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "bun run --cwd apps/editor dev"
+  }
+}
